@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommendation System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body style="background-color: aqua;">
+
+<h1>🎬 Movie Recommendation System</h1>
+
+<form method="POST">
+    <input type="text" name="movie" placeholder="Enter movie name" required>
+    <button type="submit">Recommend</button>
+</form>
+
+{% if recommendations %}
+    <h2 style="color: green;">Movies suggested for you:</h2>
+    <ul>
+        {% for movie in recommendations %}
+            <li>{{ movie }}</li>
+        {% endfor %}
+    </ul>
+{% endif %}
+
+</body>
+</html>
